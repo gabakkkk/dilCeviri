@@ -1,0 +1,13 @@
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.csprojAssemblyReference.cache
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.Properties.Resources.resources
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.csproj.GenerateResource.cache
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.csproj.CoreCompileInputs.cache
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.Form1.resources
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\bin\Debug\CeviriAsistanii.exe.config
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\bin\Debug\CeviriAsistanii.exe
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\bin\Debug\CeviriAsistanii.pdb
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.csproj.CopyComplete
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.exe
+C:\Users\Baran Arda\source\repos\CeviriAsistanii\CeviriAsistanii\obj\Debug\CeviriAsistanii.pdb
